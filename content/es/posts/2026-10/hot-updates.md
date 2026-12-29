@@ -2,7 +2,7 @@
 title: "Un estudio de las actualizaciones HOT en tablas pequeñas de PostgreSQL. Estrategias de fillfactor y particionamiento hash."
 subtitle: "Comparación del rendimiento y el uso de búferes en una tabla con actualizaciones frecuentes que cabe en shared_buffers."
 description: "Benchmark de actualizaciones HOT en PostgreSQL, fillfactor 50 y particionamiento hash, con observaciones y limitaciones para ajustar sistemas en producción."
-date: 2025-12-19
+date: 2026-10-30
 draft: false
 author: "3manuek"
 categories: ["PostgreSQL"]
